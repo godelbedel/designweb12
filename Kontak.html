@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<link rel="stylesheet" href="css/style.css">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak | Kopdes Merah Putih Cabang Latveria</title>
+</head>
+<body>
+    <header>
+        <img src="img/logo-kopdes.png" alt="Logo Kopdes Merah Putih" width="80" height="80">
+        <h1>Koperasi desa Merah Putih</h1>
+        <nav>
+            <a href="index.html">Beranda</a>
+            <a href="katalog.html">Katalog</a>
+            <a href="kontak.html">Kontak</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Hubungi Pengurus Kopdes</h2>
+            <p>Jam operasional menyesuaikan jadwal peresmian (ga tau sih ampe kapan). Silakan hubungi kontak berikut apabila gerai terlihat tergembok.</p>
+            <ul>
+                <li>Email: <a href="mailto:penguruskopdes@gmail.com">penguruskopdes@gmail.com</a></li>
+                <li>Telepon: 0812-3456-7890 (aktif di luar jam baris-berbaris)</li>
+                <li>Alamat: Hutan, Kediten, Kec. Plantungan, Kabupaten Kendal, Jawa Tengah 51362</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Peta Lokasi Gerai</h2>
+            <p>Pastikan sinyal internet Anda kuat sebelum mencari titik gerai di peta ini.</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3654.6752409095548!2d109.9554761!3d-7.148884499999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e706d007db271b9%3A0xfe55ed71f61da12!2sKopdes%20kediten!5e1!3m2!1sid!2sid!4v1796472881656!5m2!1sid!2sid" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </section>
+
+        <section>
+            <h2>Kotak Aspirasi dan Keluhan Warga</h2>
+            <form action="#" method="post">
+                <p>
+                    <label for="nama">Nama Warga:</label><br>
+                    <input type="text" id="nama" name="nama" required>
+                </p>
+
+                <p>
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email" required>
+                </p>
+
+                <p>
+                    <label for="telepon">Nomor HP / WhatsApp:</label><br>
+                    <input type="tel" id="telepon" name="telepon" required>
+                </p>
+
+                <fieldset>
+                    <legend>Kategori Laporan</legend>
+                    <input type="radio" id="laporan-lokasi" name="kategori" value="lokasi" required>
+                    <label for="laporan-lokasi">Lokasi Gerai Terlalu Masuk Hutan</label><br>
+
+                    <input type="radio" id="laporan-stok" name="kategori" value="stok">
+                    <label for="laporan-stok">Stok Kosong / Gerai Belum Buka</label><br>
+
+                    <input type="radio" id="laporan-usul" name="kategori" value="usul">
+                    <label for="laporan-usul">Usul Musyawarah Desa</label>
+                </fieldset>
+
+                <p>
+                    <label for="pesan">Isi Keluhan atau Masukan:</label><br>
+                    <textarea id="pesan" name="pesan" rows="4" cols="40" required></textarea>
+                </p>
+
+                <p>
+                    <button type="submit">Kirim ke Pengurus</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Kopdes Merah Putih Cabang Latveria. Dari Pusat, Untuk Warga (Katanya).</p>
+    </footer>
+</body>
+</html>
